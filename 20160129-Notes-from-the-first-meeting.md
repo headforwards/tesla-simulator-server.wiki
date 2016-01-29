@@ -2,7 +2,7 @@ Very rough notes from the meeting so we don't forget.
 
 Lots of great ideas. We have committed to creating a beep world implementation for next week. The goal is to get a client side to make the call and a server side to authenticate and respond with the correct result.
 
-Requirements  
+**Requirements**  
 It should be possible to easily switch the client side from the mock up to the actual car  
 It should be possible to make a call in the client that gets a response from the car  
 It should be possible to make a call in the client that gets the same response in the server as the car  

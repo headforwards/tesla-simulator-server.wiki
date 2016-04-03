@@ -9,4 +9,4 @@ So that we're all on the same page as to how it'll all fit together:
 * Sim->car is a many-1 relationshipt
 * The sim may have multiple instances/users looking at the same car
 
-![](https://drive.google.com/open?id=0B7KGuEakMUgXZl9jeDJOOUJmZ2s)
+![](http://gdriv.es/hf-tesla-assets/Tesla Sim Network Concept.png)
